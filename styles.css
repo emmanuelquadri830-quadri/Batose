@@ -1446,13 +1446,12 @@ h3 {
   display: inline-flex;
   align-items: center;
   margin-bottom: 28px;
-  opacity: 0.95;
-  filter: brightness(0) invert(1);
+  opacity: 1;
   transition: opacity 200ms var(--ease);
 }
 
 .footerBrand:hover {
-  opacity: 0.75;
+  opacity: 0.8;
 }
 
 .footerBrandCol h2 {
