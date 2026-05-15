@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Bactose packaging angle</title>
+  <desc id="desc">A premium angled Bactose carton and capsule sleeve mockup.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f8f7f2"/>
+      <stop offset="1" stop-color="#e8f4e7"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" x2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e6f6ef"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="44" stdDeviation="38" flood-color="#25301f" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1400" height="1100" fill="url(#bg)"/>
+  <ellipse cx="706" cy="826" rx="444" ry="110" fill="#15351b" opacity=".08"/>
+  <g filter="url(#shadow)" transform="translate(480 210) skewY(-7)">
+    <path d="M0 70 390 0 570 120 180 200Z" fill="#f5fbf7"/>
+    <path d="M0 70 180 200 180 745 0 610Z" fill="#dff0e8"/>
+    <path d="M180 200 570 120 570 660 180 745Z" fill="url(#box)"/>
+    <path d="M54 142 146 197 146 536 54 470Z" fill="#15d3ad"/>
+    <text x="236" y="300" fill="#142a17" font-family="Inter, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="-5">bactose.</text>
+    <text x="244" y="374" fill="#526054" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600">Lactose Support</text>
+    <text x="244" y="422" fill="#526054" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="600">Probiotics</text>
+    <rect x="244" y="500" width="210" height="58" rx="29" fill="#ccfb83"/>
+    <text x="284" y="538" fill="#143118" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="800">7 DAY ROUTINE</text>
+  </g>
+  <g transform="translate(230 610) rotate(-8)" filter="url(#shadow)">
+    <rect width="500" height="170" rx="34" fill="#ffffff"/>
+    <circle cx="82" cy="84" r="44" fill="#15d3ad"/>
+    <circle cx="188" cy="84" r="44" fill="#f0f6ef"/>
+    <circle cx="294" cy="84" r="44" fill="#15d3ad"/>
+    <circle cx="400" cy="84" r="44" fill="#f0f6ef"/>
+  </g>
+</svg>

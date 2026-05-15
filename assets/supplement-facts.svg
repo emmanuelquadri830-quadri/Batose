@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">Bactose supplement facts panel</title>
+  <desc id="desc">A readable supplement facts label styled for a wellness product gallery.</desc>
+  <rect width="1200" height="1600" fill="#f8f7f2"/>
+  <rect x="110" y="110" width="980" height="1380" rx="34" fill="#fff" stroke="#142a17" stroke-width="5"/>
+  <text x="160" y="230" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800">Supplement Facts</text>
+  <rect x="160" y="278" width="880" height="18" fill="#101d13"/>
+  <text x="160" y="360" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Serving Size 2 Capsules</text>
+  <text x="160" y="410" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Servings Per Container 7</text>
+  <rect x="160" y="448" width="880" height="10" fill="#101d13"/>
+  <text x="160" y="522" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">Amount Per Serving</text>
+  <text x="860" y="522" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700">%DV</text>
+  <rect x="160" y="550" width="880" height="5" fill="#101d13"/>
+  <text x="160" y="635" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">Probiotic Blend</text>
+  <text x="860" y="635" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="800">10B CFU</text>
+  <text x="160" y="704" fill="#334235" font-family="Arial, Helvetica, sans-serif" font-size="30">Lactobacillus acidophilus</text>
+  <text x="160" y="758" fill="#334235" font-family="Arial, Helvetica, sans-serif" font-size="30">Bifidobacterium lactis</text>
+  <text x="160" y="812" fill="#334235" font-family="Arial, Helvetica, sans-serif" font-size="30">Lactobacillus plantarum</text>
+  <line x1="160" y1="862" x2="1040" y2="862" stroke="#101d13" stroke-width="4"/>
+  <text x="160" y="935" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Prebiotic Fiber</text>
+  <text x="860" y="935" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">500 mg</text>
+  <line x1="160" y1="984" x2="1040" y2="984" stroke="#101d13" stroke-width="4"/>
+  <text x="160" y="1058" fill="#101d13" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Other Ingredients</text>
+  <text x="160" y="1118" fill="#334235" font-family="Arial, Helvetica, sans-serif" font-size="28">Vegetable capsule, rice flour, silica.</text>
+  <rect x="160" y="1170" width="880" height="10" fill="#101d13"/>
+  <text x="160" y="1242" fill="#334235" font-family="Arial, Helvetica, sans-serif" font-size="26">Daily Value not established. Store in a cool, dry place.</text>
+  <text x="160" y="1294" fill="#334235" font-family="Arial, Helvetica, sans-serif" font-size="26">Designed as a 7-day probiotic wellness routine.</text>
+  <rect x="160" y="1360" width="250" height="58" rx="29" fill="#15d3ad"/>
+  <text x="206" y="1399" fill="#073b31" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="800">BACTOSE</text>
+</svg>
