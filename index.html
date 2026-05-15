@@ -423,74 +423,77 @@
     </main>
 
     <footer class="siteFooter" aria-labelledby="footer-heading">
-      <div class="footerInner">
-        <div class="footerPrimary">
-          <div class="footerBrandBlock">
+
+      <div class="footerTop">
+        <div class="footerTopInner">
+          <div class="footerBrandCol">
             <a class="footerBrand" href="#top" aria-label="Bactose home">
               <img class="brandLogo brandLogoFooter" src="./assets/bactose-logo.png" alt="Bactose" />
             </a>
             <h2 id="footer-heading">A calmer monthly ritual for dairy lovers.</h2>
-            <p>
-              Bactose brings a modern probiotic routine to everyday wellness, designed
-              for simplicity, confidence, and a softer relationship with dairy.
+            <p class="footerTagline">
+              Bactose brings a modern probiotic routine to everyday wellness,
+              designed for simplicity and a softer relationship with dairy.
             </p>
           </div>
 
-          <form class="footerNewsletter" aria-label="Newsletter signup">
-            <p class="footerLabel">The Digest</p>
-            <h3>Science, routines, and dairy-friendly notes.</h3>
-            <div class="footerSignup">
+          <div class="footerNewsletterCol">
+            <p class="footerKicker">The Digest</p>
+            <p class="footerNewsletterHeading">Science, routines,<br>and dairy-friendly notes.</p>
+            <form class="footerSignupRow" aria-label="Newsletter signup">
               <label class="srOnly" for="footer-email">Email address</label>
-              <input id="footer-email" type="email" name="email" placeholder="email@example.com" />
+              <input id="footer-email" type="email" name="email" placeholder="your@email.com" />
               <button type="submit">Join</button>
-            </div>
-            <p>Occasional updates. No noise, no overcomplication.</p>
-          </form>
+            </form>
+            <p class="footerSignupNote">Occasional updates. No noise.</p>
+          </div>
         </div>
+      </div>
 
-        <div class="footerNavGrid" aria-label="Footer navigation">
-          <nav class="footerNavColumn" aria-label="Products">
+      <div class="footerMid">
+        <div class="footerMidInner">
+          <nav class="footerNavCol" aria-label="Products">
             <h3>Products</h3>
             <a href="#buy">Shop Bactose</a>
             <a href="#buy">Monthly Routine</a>
             <a href="#comparison-title">Bactose vs. Lactase</a>
           </nav>
-
-          <nav class="footerNavColumn" aria-label="Learn">
+          <nav class="footerNavCol" aria-label="Learn">
             <h3>Learn</h3>
             <a href="#buy">The Science</a>
             <a href="#faq-title">FAQ</a>
             <a href="#reviews-title">Reviews</a>
           </nav>
-
-          <nav class="footerNavColumn" aria-label="Support">
+          <nav class="footerNavCol" aria-label="Support">
             <h3>Support</h3>
             <a href="#contact">Contact</a>
             <a href="#account">Account</a>
             <a href="#shipping">Shipping</a>
           </nav>
-
-          <nav class="footerNavColumn" aria-label="Social">
+          <nav class="footerNavCol" aria-label="Social">
             <h3>Social</h3>
             <a href="#instagram">Instagram</a>
             <a href="#tiktok">TikTok</a>
             <a href="#journal">Journal</a>
           </nav>
         </div>
+      </div>
 
-        <div class="footerBottom">
+      <div class="footerBase">
+        <div class="footerBaseInner">
           <p>© 2026 Bactose. A Bactories Inc. brand.</p>
-          <p>
-            These statements have not been evaluated by the Food and Drug Administration.
+          <p class="footerDisclaimer">
+            These statements have not been evaluated by the FDA.
             This product is not intended to diagnose, treat, cure, or prevent any disease.
           </p>
-          <div>
+          <div class="footerLegal">
             <a href="#privacy">Privacy</a>
             <a href="#terms">Terms</a>
             <a href="#accessibility">Accessibility</a>
           </div>
         </div>
       </div>
+
     </footer>
 
     <script type="module" src="./main.js"></script>
