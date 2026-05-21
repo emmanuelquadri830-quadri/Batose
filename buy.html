@@ -19,9 +19,12 @@
   <body>
     <div class="announcement" aria-label="Promotion">
       <div class="marquee">
-        <span>Free Shipping on All Orders - Use Code TRY20 for 20% OFF</span>
-        <span>Free Shipping on All Orders - Use Code TRY20 for 20% OFF</span>
-        <span>Free Shipping on All Orders - Use Code TRY20 for 20% OFF</span>
+        <span>Free Shipping on All Orders &nbsp;·&nbsp; Use Code <strong style="color:#15d3ad;font-weight:700;">TRY20</strong> for 20% OFF</span>
+        <span>Free Shipping on All Orders &nbsp;·&nbsp; Use Code <strong style="color:#15d3ad;font-weight:700;">TRY20</strong> for 20% OFF</span>
+        <span>Free Shipping on All Orders &nbsp;·&nbsp; Use Code <strong style="color:#15d3ad;font-weight:700;">TRY20</strong> for 20% OFF</span>
+        <span>Free Shipping on All Orders &nbsp;·&nbsp; Use Code <strong style="color:#15d3ad;font-weight:700;">TRY20</strong> for 20% OFF</span>
+        <span>Free Shipping on All Orders &nbsp;·&nbsp; Use Code <strong style="color:#15d3ad;font-weight:700;">TRY20</strong> for 20% OFF</span>
+        <span>Free Shipping on All Orders &nbsp;·&nbsp; Use Code <strong style="color:#15d3ad;font-weight:700;">TRY20</strong> for 20% OFF</span>
       </div>
     </div>
 
@@ -56,44 +59,26 @@
       <section class="commerceHero" id="buy" aria-labelledby="hero-title">
         <div class="ambientGlow" aria-hidden="true"></div>
 
-        <div class="productTheater productGallery" data-reveal>
-          <div class="galleryHeader">
-            <span>Product gallery</span>
-            <strong>Bactose product set</strong>
+        <div class="productTheater pgMedia" data-reveal>
+          <div class="pgMainWrap">
+            <img id="pgMainImage"
+              src="./assets/product-gallery/bactose-teal-flatlay.jpg"
+              alt="Bactose Lactose Support Probiotics"
+              loading="eager" />
           </div>
-
-          <div class="galleryEditorialGrid" aria-label="Bactose product image gallery">
-            <figure class="galleryTile galleryTileFeatured">
-              <figcaption>Product scene</figcaption>
-              <img
-                src="./assets/product-gallery/bactose-product-scene.jpg"
-                alt="Bactose product packaging and blister pack styled with a glass and wood blocks"
-              />
-            </figure>
-
-            <figure class="galleryTile">
-              <figcaption>Packaging flatlay</figcaption>
-              <img
-                src="./assets/product-gallery/bactose-teal-flatlay.jpg"
-                alt="Bactose probiotic box and blister pack on a teal background"
-              />
-            </figure>
-
-            <figure class="galleryTile">
-              <figcaption>Blister detail</figcaption>
-              <img
-                src="./assets/product-gallery/bactose-hands-blister.jpg"
-                alt="Hands holding a Bactose blister pack against a peach background"
-              />
-            </figure>
-
-            <figure class="galleryTile galleryTileFacts">
-              <figcaption>Supplement facts</figcaption>
-              <img
-                src="./assets/product-gallery/bactose-supplement-facts.jpg"
-                alt="Bactose supplement facts and storage information on the product box"
-              />
-            </figure>
+          <div class="pgThumbs" role="list" aria-label="Product views">
+            <button class="pgThumb" data-img="./assets/product-gallery/bactose-product-scene.jpg" aria-label="Product scene" aria-pressed="false">
+              <img src="./assets/product-gallery/bactose-product-scene.jpg" alt="" />
+            </button>
+            <button class="pgThumb is-active" data-img="./assets/product-gallery/bactose-teal-flatlay.jpg" aria-label="Packaging flatlay" aria-pressed="true">
+              <img src="./assets/product-gallery/bactose-teal-flatlay.jpg" alt="" />
+            </button>
+            <button class="pgThumb" data-img="./assets/product-gallery/bactose-hands-blister.jpg" aria-label="Blister detail" aria-pressed="false">
+              <img src="./assets/product-gallery/bactose-hands-blister.jpg" alt="" />
+            </button>
+            <button class="pgThumb" data-img="./assets/product-gallery/bactose-supplement-facts.jpg" aria-label="Supplement facts" aria-pressed="false">
+              <img src="./assets/product-gallery/bactose-supplement-facts.jpg" alt="" />
+            </button>
           </div>
         </div>
 
@@ -143,161 +128,95 @@
       </section>
 
       <section class="comparisonSection lowerSection" aria-labelledby="comparison-title">
-        <div class="sectionIntro comparisonIntro" data-reveal>
-          <div>
-            <p class="sectionKicker">Bactose vs. lactase</p>
-            <h2 id="comparison-title">A calmer routine for dairy support.</h2>
+        <h2 id="comparison-title" class="srOnly">Bactose vs. Lactase Enzymes</h2>
+        <div class="vsTable" data-reveal>
+          <div class="vsTableHeader">
+            <div class="vsHeaderLeft">
+              <img class="brandLogo brandLogoComparison" src="./assets/bactose-logo.png" alt="Bactose" />
+            </div>
+            <div></div>
+            <div class="vsHeaderRight">
+              <strong>Lactase</strong>
+              <em>Enzymes</em>
+            </div>
           </div>
-          <p>
-            Bactose is built as a probiotic supplement for dairy lovers using a simple
-            7-day monthly routine. Lactase enzymes are used differently: before or with
-            dairy, one meal at a time.
-          </p>
-        </div>
-
-        <div class="comparisonGrid" data-reveal>
-          <article class="comparisonPanel comparisonPanelFeatured">
-            <div class="comparisonPanelHeader">
-              <div class="comparisonLogo">
-                <img class="brandLogo brandLogoComparison" src="./assets/bactose-logo.png" alt="Bactose" />
-              </div>
-              <p>Probiotic supplement</p>
-            </div>
-
-            <div class="comparisonRows" aria-label="Bactose benefits">
-              <div class="comparisonRow">
-                <span class="comparisonIcon" aria-hidden="true">01</span>
-                <div>
-                  <span>Routine</span>
-                  <strong>Structured routine</strong>
-                </div>
-              </div>
-              <div class="comparisonRow">
-                <span class="comparisonIcon" aria-hidden="true">02</span>
-                <div>
-                  <span>Usage style</span>
-                  <strong>Not taken with individual meals</strong>
-                </div>
-              </div>
-              <div class="comparisonRow">
-                <span class="comparisonIcon" aria-hidden="true">03</span>
-                <div>
-                  <span>Supplement type</span>
-                  <strong>Probiotic supplement</strong>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <article class="comparisonPanel comparisonPanelMuted">
-            <div class="comparisonPanelHeader">
-              <div class="comparisonLogo">
-                <strong>Lactase</strong>
-                <em>Enzymes</em>
-              </div>
-              <p>Enzyme supplement</p>
-            </div>
-
-            <div class="comparisonRows" aria-label="Lactase comparison">
-              <div class="comparisonRow">
-                <span class="comparisonIcon" aria-hidden="true">01</span>
-                <div>
-                  <span>Routine</span>
-                  <strong>Per-meal use</strong>
-                </div>
-              </div>
-              <div class="comparisonRow">
-                <span class="comparisonIcon" aria-hidden="true">02</span>
-                <div>
-                  <span>Usage style</span>
-                  <strong>Taken before or with dairy</strong>
-                </div>
-              </div>
-              <div class="comparisonRow">
-                <span class="comparisonIcon" aria-hidden="true">03</span>
-                <div>
-                  <span>Supplement type</span>
-                  <strong>Enzyme supplement</strong>
-                </div>
-              </div>
-            </div>
-          </article>
+          <div class="vsRow" role="row">
+            <span class="vsLeft">Structured routine</span>
+            <span class="vsArrows" aria-hidden="true">← →</span>
+            <span class="vsRight">Per-meal use</span>
+          </div>
+          <div class="vsRow vsRowAlt" role="row">
+            <span class="vsLeft">Not taken with individual meals</span>
+            <span class="vsArrows" aria-hidden="true">← →</span>
+            <span class="vsRight">Taken before or with dairy</span>
+          </div>
+          <div class="vsRow" role="row">
+            <span class="vsLeft">Probiotic supplement</span>
+            <span class="vsArrows" aria-hidden="true">← →</span>
+            <span class="vsRight">Enzyme supplement</span>
+          </div>
         </div>
       </section>
 
-      <section class="educationSection lowerSection" aria-labelledby="education-title">
-        <div class="eduLayout" data-reveal>
+      <section class="aboutSection lowerSection" aria-labelledby="about-title">
+        <div class="aboutLayout" data-reveal>
 
-          <div class="eduCopy">
-            <p class="sectionKicker">Why Bactose?</p>
-            <h2 id="education-title">A calmer approach to dairy support.</h2>
-            <p class="eduDesc">
-              Unlike meal-by-meal enzyme supplements, Bactose is a structured
-              7-day probiotic routine designed to be simple, repeatable, and
-              free from the friction of planning around every dairy moment.
-            </p>
-            <a class="eduCta" href="#checkout">Get Bactose Now</a>
+          <div class="aboutLeft">
+            <p class="sectionKicker">What is Bactose?</p>
+            <h2 id="about-title" class="aboutHeadline">Bactose,<br>It's a probiotic.</h2>
+            <p class="aboutDesc">A 7-day monthly probiotic routine — a different approach to dairy support than meal-by-meal enzyme pills.</p>
+
+            <div class="aboutStats" aria-label="Key figures">
+              <div class="aboutStat">
+                <strong>14</strong>
+                <span>Capsules<br>per box</span>
+              </div>
+              <div class="aboutStat">
+                <strong>7</strong>
+                <span>Day<br>course</span>
+              </div>
+              <div class="aboutStat">
+                <strong>30</strong>
+                <span>Day<br>guarantee</span>
+              </div>
+            </div>
+
+            <a class="aboutCta" href="#checkout">Get Bactose Now</a>
+            <p class="aboutPromo">Get an additional <strong>20% off</strong> your first subscription — use code <strong>TRY20</strong> at checkout.</p>
           </div>
 
-          <div class="eduTable" aria-label="Bactose comparison table">
-            <div class="eduTableHead">
-              <div class="eduTableHeadFeature" aria-hidden="true"></div>
-              <div class="eduCol eduColFeatured">
-                <img class="brandLogo brandLogoEdu" src="./assets/bactose-logo.png" alt="Bactose" />
+          <div class="aboutRight">
+
+            <div class="aboutStatement" data-editorial-sr data-sr-delay="0">
+              <p>
+                A probiotic structured differently! Most probiotics are general.
+                Bactose® is built around a focused 7-day routine designed for
+                those looking for a different approach to dairy.
+              </p>
+            </div>
+
+            <div class="aboutRCard">
+              <div class="aboutRCardImg" data-editorial-sr="image" data-sr-delay="0">
+                <img src="./assets/product-gallery/spilled-milk-on-blue.jpg" alt="Spilled milk from a pink bottle on a teal background" loading="lazy" />
               </div>
-              <div class="eduCol eduColMuted">
-                <strong>Lactase</strong>
-                <em>Enzymes</em>
+              <div class="aboutRCardBody">
+                <span class="aboutRKicker" data-editorial-sr data-sr-delay="80">Why Bactose?</span>
+                <h3 class="aboutRHeadline" data-editorial-sr data-sr-delay="180">Lactose is hiding in many foods &amp; drinks.</h3>
+                <p class="aboutRDesc" data-editorial-sr data-sr-delay="280">Many foods and drinks contain dairy, it's a fact of life and it's hard to avoid. Many people try to avoid dairy by substituting highly processed dairy alternatives, or they attempt to avoid dairy altogether.</p>
               </div>
             </div>
 
-            <div class="eduTableBody" role="list">
-              <div class="eduRow" role="listitem">
-                <span class="eduRowLabel">7-day routine</span>
-                <span class="eduCell eduCellFeatured" aria-label="Yes">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-                </span>
-                <span class="eduCell eduCellMuted" aria-label="No">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" fill="none"/></svg>
-                </span>
+            <div class="aboutRCard">
+              <div class="aboutRCardImg" data-editorial-sr="image" data-sr-delay="0">
+                <img src="./assets/product-gallery/yellow-milk-bottles.jpg" alt="Milk bottles with red striped straws on a yellow background" loading="lazy" />
               </div>
-              <div class="eduRow" role="listitem">
-                <span class="eduRowLabel">Monthly structure</span>
-                <span class="eduCell eduCellFeatured" aria-label="Yes">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-                </span>
-                <span class="eduCell eduCellMuted" aria-label="No">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" fill="none"/></svg>
-                </span>
-              </div>
-              <div class="eduRow" role="listitem">
-                <span class="eduRowLabel">Not taken with meals</span>
-                <span class="eduCell eduCellFeatured" aria-label="Yes">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-                </span>
-                <span class="eduCell eduCellMuted" aria-label="No">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" fill="none"/></svg>
-                </span>
-              </div>
-              <div class="eduRow" role="listitem">
-                <span class="eduRowLabel">Probiotic support</span>
-                <span class="eduCell eduCellFeatured" aria-label="Yes">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-                </span>
-                <span class="eduCell eduCellMuted" aria-label="No">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" fill="none"/></svg>
-                </span>
-              </div>
-              <div class="eduRow" role="listitem">
-                <span class="eduRowLabel">Calm dairy-friendly approach</span>
-                <span class="eduCell eduCellFeatured" aria-label="Yes">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5 6.5 12 13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
-                </span>
-                <span class="eduCell eduCellMuted" aria-label="Partial">
-                  <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" fill="none"/></svg>
-                </span>
+              <div class="aboutRCardBody">
+                <span class="aboutRKicker" data-editorial-sr data-sr-delay="80">Bactose</span>
+                <h3 class="aboutRHeadline" data-editorial-sr data-sr-delay="180">It doesn't contain lactase.</h3>
+                <p class="aboutRDesc" data-editorial-sr data-sr-delay="280">Bactose® doesn't contain lactase enzymes. It's made for simplicity: no daily pill habit, no complicated schedules, just a 7-day course that fits into everyday life. You may continue using lactase enzymes or lactose-free dairy as needed while using Bactose®.</p>
               </div>
             </div>
+
           </div>
 
         </div>
@@ -311,45 +230,45 @@
 
         <div class="faqList" data-reveal>
           <details class="faqItem">
-            <summary>How does Bactose work?</summary>
+            <summary>How does Bactose&#8482; work?</summary>
             <div class="faqBody">
-              <p>Bactose is a probiotic routine designed as a different approach to dairy support.</p>
+              <p>Bactose&#174; is a probiotic dietary supplement. It contains Lactobacillus acidophilus and is intended to be used as a simple 7-day routine as part of your monthly wellness habits.</p>
             </div>
           </details>
           <details class="faqItem">
-            <summary>How long does Bactose last?</summary>
+            <summary>How long does Bactose&#8482; last?</summary>
             <div class="faqBody">
-              <p>Bactose is designed as a monthly routine: 14 capsules taken twice a day for 7 days.</p>
+              <p>Bactose&#174; is intended to be taken as a 7-day course. If you choose to continue, you may repeat the 7-day course monthly as part of a routine. Individual experiences vary.</p>
             </div>
           </details>
           <details class="faqItem">
-            <summary>How long does it take for Bactose to work?</summary>
+            <summary>How long does it take for Bactose&#8482; to work?</summary>
             <div class="faqBody">
-              <p>Use it as a 7-day course and continue monthly as part of your routine.</p>
+              <p>Bactose&#174; is designed for routine use, not immediate, per-meal use. Individual experiences vary.</p>
             </div>
           </details>
           <details class="faqItem">
             <summary>Is there a money-back guarantee?</summary>
             <div class="faqBody">
-              <p>Yes. Bactose includes a 30-day money back guarantee.</p>
+              <p>Yes. We offer a 30-day satisfaction guarantee. If you're not satisfied, contact us through our website for help.</p>
             </div>
           </details>
           <details class="faqItem">
             <summary>No obligation, easy to skip or cancel subscriptions?</summary>
             <div class="faqBody">
-              <p>Subscriptions are designed to be simple, with the flexibility to skip or cancel.</p>
+              <p>Yes. You can manage, skip, or cancel your subscription anytime through your customer portal.</p>
             </div>
           </details>
           <details class="faqItem">
             <summary>Storage conditions?</summary>
             <div class="faqBody">
-              <p>Store Bactose according to the product packaging and keep it ready for your monthly routine.</p>
+              <p>At 75°F or below, out of direct sunlight, away from heat and moisture.</p>
             </div>
           </details>
           <details class="faqItem">
             <summary>Common side effects of probiotics?</summary>
             <div class="faqBody">
-              <p>Some people may notice temporary digestive changes when starting a probiotic.</p>
+              <p>As with many probiotic supplements, some individuals may experience temporary digestive changes such as gas, bloating, or mild cramping. These effects are generally temporary. To reduce discomfort, consider taking Bactose&#174; with food or reducing to one capsule daily. Discontinue use and consult a healthcare professional if symptoms persist or worsen.</p>
             </div>
           </details>
         </div>

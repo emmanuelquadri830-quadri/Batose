@@ -119,7 +119,95 @@ function initCinematicImageMotion() {
   update();
 }
 
+function initProductGallery() {
+  const mainImg = document.getElementById("pgMainImage");
+  const thumbs = Array.from(document.querySelectorAll(".pgThumb"));
+  if (!mainImg || !thumbs.length) return;
+
+  let currentIndex = thumbs.findIndex((t) => t.classList.contains("is-active"));
+  if (currentIndex < 0) currentIndex = 0;
+
+  let slideshowTimer = null;
+  let transitioning = false;
+
+  function setActive(index) {
+    thumbs.forEach((t, i) => {
+      t.classList.toggle("is-active", i === index);
+      t.setAttribute("aria-pressed", i === index ? "true" : "false");
+    });
+  }
+
+  function switchTo(index) {
+    if (transitioning || index === currentIndex) return;
+    transitioning = true;
+    currentIndex = index;
+
+    mainImg.style.opacity = "0";
+    mainImg.style.transform = "scale(0.975)";
+
+    setTimeout(() => {
+      mainImg.src = thumbs[index].getAttribute("data-img");
+      setActive(index);
+
+      requestAnimationFrame(() => {
+        mainImg.style.opacity = "1";
+        mainImg.style.transform = "scale(1)";
+        setTimeout(() => { transitioning = false; }, 520);
+      });
+    }, 420);
+  }
+
+  function advance() {
+    switchTo((currentIndex + 1) % thumbs.length);
+  }
+
+  function resetTimer() {
+    clearInterval(slideshowTimer);
+    if (!reduceMotion) {
+      slideshowTimer = setInterval(advance, 20000);
+    }
+  }
+
+  thumbs.forEach((thumb, i) => {
+    thumb.addEventListener("click", () => {
+      if (i === currentIndex || transitioning) return;
+      switchTo(i);
+      resetTimer();
+    });
+  });
+
+  resetTimer();
+}
+
+function initEditorialSR() {
+  const items = document.querySelectorAll("[data-editorial-sr]");
+  if (!items.length) return;
+
+  if (!("IntersectionObserver" in window)) {
+    items.forEach((el) => el.classList.add("sr-visible"));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const delay = entry.target.getAttribute("data-sr-delay") || "0";
+          entry.target.style.transitionDelay = delay + "ms";
+          entry.target.classList.add("sr-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { rootMargin: "0px 0px -6% 0px", threshold: 0.12 }
+  );
+
+  items.forEach((el) => observer.observe(el));
+}
+
 initReveal();
 initQuantity();
 initProductParallax();
 initCinematicImageMotion();
+initProductGallery();
+initEditorialSR();
